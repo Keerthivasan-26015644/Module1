@@ -28,3 +28,4 @@ print("Imaginary part:", c.imag)
 <img width="322" height="130" alt="image" src="https://github.com/user-attachments/assets/cc566b7a-8fc8-44f5-a426-4bb611088b50" />
 
 ## Result
+Thus, the Python program was executed successfully, and the expected output was obtained.
